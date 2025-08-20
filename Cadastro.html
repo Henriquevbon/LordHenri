@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Cadastro.css">
+    <title>Cadastro</title>
+    <link rel="stylesheet" media="(max-width:550px)" href="styles.css">
+</head>
+<body>
+    <div id="principal">
+        <header>
+            <img src="logo.png" alt="" id="logo">
+            <input type="search" name="" id="search">
+            <img src="search.png" alt="" class="lupa">
+            <a href="Login.html" class="login">Login</a>
+            <a href="Cadastro.html" class="cadastre">Cadastre-se</a>
+            <a href=""><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--!Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M0 24C0 10.7 10.7 0 24 0L69.5 0c22 0 41.5 12.8 50.6 32l411 0c26.3 0 45.5 25 38.6 50.4l-41 152.3c-8.5 31.4-37 53.3-69.5 53.3l-288.5 0 5.4 28.5c2.2 11.3 12.1 19.5 23.6 19.5L488 336c13.3 0 24 10.7 24 24s-10.7 24-24 24l-288.3 0c-34.6 0-64.3-24.6-70.7-58.5L77.4 54.5c-.7-3.8-4-6.5-7.9-6.5L24 48C10.7 48 0 37.3 0 24zM128 464a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zm336-48a48 48 0 1 1 0 96 48 48 0 1 1 0-96z"/></svg></a>
+            
+            <nav>
+            <ul>
+                <li>
+                 <a href="index.html">Home</a>
+                </li>
+                <li class="dropdown">
+                 <a href="">Produtos</a>
+
+                 <div class="dropdown-menu">
+                    <a href="Caixa.html">Caixas</a>
+                    <a href="Singles.html">Singles</a>
+                 </div>
+                </li>
+                <li>
+                 <a href="Sobre.html">Sobre</a>
+                </li>
+                <li>
+                 <a href="Contato.html">contato</a>
+                </li>
+            </ul>
+            </nav>
+        </header>
+        <search>
+            <div class="form-container">
+        <h2>Cadastro de Usuário</h2>
+        <form action="#" method="POST">
+            <label for="nome">Nome Completo:</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="senha" required>
+
+            <label for="confirmar-senha">Confirmar Senha:</label>
+            <input type="password" id="confirmar-senha" name="confirmar-senha" required>
+
+            <label for="sexo">Sexo:</label>
+            <select id="sexo" name="sexo">
+                <option value="masculino">Masculino</option>
+                <option value="feminino">Feminino</option>
+                <option value="outros">Outros</option>
+            </select>
+
+            <label for="data-nascimento">Data de Nascimento:</label>
+            <input type="date" id="data-nascimento" name="data-nascimento" required>
+
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(XX) XXXXX-XXXX" required>
+
+            <button type="submit">Cadastrar</button>
+        </form>
+    </div>
+        <img src="rodape.png" alt="" class="rodape">
+        </search>
+    </div>
+</body>
+</html>
